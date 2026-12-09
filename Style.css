@@ -1,0 +1,221 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Georgia, serif;
+    color: #432332;
+    background: #fffafa;
+}
+
+/* NAVBAR */
+header {
+    background: #f5d9e7;
+    padding: 20px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.logo {
+    font-size: 30px;
+    font-weight: bold;
+    font-style: italic;
+}
+
+.logo span {
+    display: block;
+    font-size: 12px;
+    letter-spacing: 3px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #432332;
+    margin-left: 20px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #b34e80;
+}
+
+/* HOME */
+.hero {
+    background: linear-gradient(
+        120deg, #fce8f0, #fffafa
+    );
+    padding: 80px 7%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+
+.hero-text {
+    flex: 1;
+    min-width: 280px;
+}
+
+.hero-text h1 {
+    font-size: 38px;
+    margin-bottom: 15px;
+}
+
+.hero-text h2 {
+    font-size: 26px;
+    margin-bottom: 20px;
+}
+
+.hero-text p {
+    line-height: 1.9;
+    margin-bottom: 25px;
+}
+
+.hero-photo {
+    flex: 1;
+    min-width: 260px;
+    text-align: center;
+}
+
+.hero-photo img {
+    width: 100%;
+    max-width: 350px;
+    height: 420px;
+    object-fit: cover;
+    border-radius: 20px;
+}
+
+.btn {
+    display: inline-block;
+    background: #b84f83;
+    color: white;
+    padding: 13px 28px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.btn:hover {
+    background: #87365f;
+}
+
+/* MAKEUP */
+.makeup {
+    padding: 65px 7%;
+    text-align: center;
+}
+
+.makeup h2,
+.about h2,
+.contact h2 {
+    font-size: 36px;
+    font-style: italic;
+    color: #a64c7c;
+    margin-bottom: 15px;
+}
+
+.subtitle {
+    margin-bottom: 35px;
+}
+
+.makeup-container {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.makeup-card {
+    background: #fff0f5;
+    width: 30%;
+    min-width: 230px;
+    padding: 18px;
+    border-radius: 18px;
+    box-shadow: 0 5px 15px #e8cbd8;
+}
+
+.makeup-card img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.makeup-card h3 {
+    margin: 15px 0;
+    font-size: 23px;
+}
+
+.makeup-card p {
+    line-height: 1.7;
+}
+
+/* ABOUT */
+.about {
+    background: #fce8f0;
+    padding: 65px 10%;
+    text-align: center;
+}
+
+.about p {
+    line-height: 2;
+    margin: 25px auto;
+    max-width: 850px;
+}
+
+.about h3 {
+    margin-top: 30px;
+}
+
+/* CONTACT */
+.contact {
+    padding: 65px 10%;
+    text-align: center;
+    line-height: 2;
+}
+
+.contact .btn {
+    margin-top: 20px;
+}
+
+/* FOOTER */
+footer {
+    background: #f5d9e7;
+    text-align: center;
+    padding: 20px;
+}
+
+/* HP */
+@media (max-width: 768px) {
+    header {
+        justify-content: center;
+        text-align: center;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 8px;
+    }
+
+    .hero {
+        text-align: center;
+    }
+
+    .hero-text h1 {
+        font-size: 30px;
+    }
+
+    .makeup-card {
+        width: 100%;
+    }
+}
